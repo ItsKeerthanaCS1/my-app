@@ -1,17 +1,17 @@
 
 import './App.css';
 import Alert from './components/alert';
-import About from './components/About';
+//import About from './components/About';
 import Navbar from './components/Navbar';
 import Textform from './components/Textform';
 import React,{useState} from 'react'; 
-import {
-  BrowserRouter as Router,
+// import {
+//   BrowserRouter as Router,
  
-  Route,
-  Routes,
+//   Route,
+//   Routes,
   
-} from "react-router-dom";
+// } from "react-router-dom";
 
  function App() {
   const [mode, setMode] = useState('light'); // whether dark mode is enabled or not
@@ -44,19 +44,19 @@ import {
   return (
    <> 
  
-<Router>
+{/* <Router> */}
   <Navbar title= "Textutils 2" about="About us" mode={mode} toggleMode={toggleMode}/> 
  <Alert alert={alert}/> 
  <div className="container my-3">   
   
   {/* <Textform showAlert={showAlert} heading="Enter the text to analyze below" />    */}
-        <Routes>
-          <Route excat path="/about" element={<About />}/>
-          <Route exact path="/textform" element={<Textform showAlert={showAlert} heading="Enter the text to analyze below" />}/>
-        </Routes>
-         
+        {/* <Routes> */}
+          {/* //<Route excat path="/about" element={<About />}/> */}
+          {/* <Route exact path="/textform" element={<Textform showAlert={showAlert} heading="Enter the text to analyze below" />}/> */}
+        {/* </Routes> */}
+         <Textform showAlert={showAlert} heading="Enter the text to analyze below" />
 </div> 
-</Router>
+{/* </Router> */}
 </>  
   );
 }
